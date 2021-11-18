@@ -12,4 +12,5 @@ Our idea for this company was inspired by recent events happening across the glo
 ## What is the purpose, values and mission?
 
 a. How can we improve the lives of people by using smart devices?
+
 b. What devices are not in the market that can help people with disabilities?
