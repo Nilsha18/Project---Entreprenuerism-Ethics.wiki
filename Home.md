@@ -1,1 +1,1 @@
-Welcome to the ALME wiki. 
+Welcome to the ALME - Automated Living Made Easy wiki. 
