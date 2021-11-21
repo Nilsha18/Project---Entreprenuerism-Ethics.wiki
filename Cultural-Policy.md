@@ -14,13 +14,5 @@ Our company's goal is to make automated living easier, and that is also our moti
 2. Inovation
 3. Customer care/support
 
-Example of Goggles Cultural Summary:
-
-1. Openness
-2. Innovation
-3. Excellence that comes with smartness
-4. Hands-on approach
-5. Small-company-family rapport
-
 
 
