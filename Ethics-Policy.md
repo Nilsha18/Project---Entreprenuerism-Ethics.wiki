@@ -28,15 +28,15 @@ ALME, Automation Living Made Easy, was founded based on a specific group of prin
        scrutinized to ensure the devices are safe and working properly.
 
 # Board
-Jill Lin - Creative Director for Apple:
+* Jill Lin - Creative Director for Apple:
      * We believe Lin’s background as Creative Director at Apple will provide us with a good foundation for our own direction in product design. Apple is 
        well known for its beautiful and streamline-designed products and we are excited for that influence to improve our product design!
 
-Martin Eberhard - Engineer:
+* Martin Eberhard - Engineer:
      * Eberhard is an American engineer, entrepreneur, and inventor. He has what it takes to bring ALME’s goals into fruition. As a former engineer of 
        Tesla, a company that is well known for their groundbreaking technology, Eberhard can provide us with the experience we need to make our own 
        advancements.
 
-Ruth Porat - Chief Financial Officer:
+* Ruth Porat - Chief Financial Officer:
      * Ruth Porat is the senior vice president and chief of Financial Officer of both Google and Alphabet inc. As someone with plenty of experience as a 
        financial officer, Porat is fully capable of keeping ALME on track of it’s financial goals.
