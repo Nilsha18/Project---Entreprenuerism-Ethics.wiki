@@ -31,6 +31,11 @@ Bryan is a Computer Science student at California State University. He has recei
 
 Daniel is a junior student at California State University East Bay. He is currently working towards obtaining his B.S in Computer Science. Daniel is a co-founder of ALME  and serves as the director for the Software Development team. He is responsible for the implementation of software that ties smart home products together. His customer satisfaction approach makes him ideal for designing products for ALME customers.
 
+### Alex Hayes
+![Alexander Hayes](https://user-images.githubusercontent.com/89275820/142778383-485aebef-02e3-47b2-97b8-e43c61262e87.jpg)
+
+Alex is currently studying Computer Science at California State University East Bay, and is an Eagle Scout. With a background in mathematics and CS applications, as well as project management, Alex has been an asset as a cofounder to the company. Alex has taken the role of CFO to a whole new level using his financial management skills to allow the company to grow effectively.
+
 ### Shanil Dutt
 ![Shanil Dutt](https://user-images.githubusercontent.com/89275820/142778308-4b2cc8bd-67b6-4c8c-963c-7897d4b6de17.JPG)
 
