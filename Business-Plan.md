@@ -1,5 +1,3 @@
-# Business Plan
-
 ## Long Term Vision
 
 ### What are the goals
