@@ -1,4 +1,3 @@
-# Ethics Policy
 # Core Items
 ALME, Automation Living Made Easy, was founded based on a specific group of principals which we strive to adhere to. In our practice, we hope to:
 1. Ensure the safety of our subscribers.
