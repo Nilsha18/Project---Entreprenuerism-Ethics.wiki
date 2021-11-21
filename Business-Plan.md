@@ -28,6 +28,7 @@ Bryan is a Computer Science student at California State University. He has recei
 Daniel is a junior student at California State University East Bay. He is currently working towards obtaining his B.S in Computer Science. Daniel is a co-founder of ALME  and serves as the director for the Software Development team. He is responsible for the implementation of software that ties smart home products together. His customer satisfaction approach makes him ideal for designing products for ALME customers.
 
 ### Shanil Dutt
+![](https://imgur.com/a/8mwLm7M)
 Shanil is a current student at the California State university of East Bay and is working towards getting his B.S in computer science and minoring in mathematics. Shanil has decided to put his skills to use by helping ALME create accessible homes that can accommodate everyone.
 
 ## Strategy
