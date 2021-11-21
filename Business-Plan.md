@@ -22,9 +22,13 @@ We have three primary external opportunities for our startup. The first is fundi
 ## Teams
 
 ### Bryan Silva Andrade
+![Bryan Silva Andrade](https://user-images.githubusercontent.com/89275820/142778375-2f40d1f6-a296-4a40-873e-4877add9f0bb.JPG)
+
 Bryan is a Computer Science student at California State University. He has received an Associates degree in Liberal Arts with emphasis in Science, Math and Engineering from De Anza Community college. He has experience in testing production IoT devices for quality assurance and subjective testing in order to streamline production apps. In addition, Bryan has experience in certification testing in regards to Thread Network Protocol. Bryan is dedicated to improving network connected devices in order to help those who need assistance living and to allow independence for those with disabilities. Bryan brings his knowledge of IoT devices to the team in order to create a plan to integrate services with products.
 
 ### Daniel Ochoa Morales
+![Daniel Ochoa Morales](https://user-images.githubusercontent.com/89275820/142778402-501e67d1-589f-4bdb-891d-f8232d9ea691.jpg)
+
 Daniel is a junior student at California State University East Bay. He is currently working towards obtaining his B.S in Computer Science. Daniel is a co-founder of ALME  and serves as the director for the Software Development team. He is responsible for the implementation of software that ties smart home products together. His customer satisfaction approach makes him ideal for designing products for ALME customers.
 
 ### Shanil Dutt
