@@ -1,4 +1,4 @@
-# Core Items
+# Core Values
 ALME, Automation Living Made Easy, was founded based on a specific group of principals which we strive to adhere to. In our practice, we hope to:
 1. Ensure the safety of our subscribers.
      * We understand that living with a disability can be difficult a lot of the time. As technology in the quality-of-life field advances, ALME is at 
@@ -27,7 +27,7 @@ ALME, Automation Living Made Easy, was founded based on a specific group of prin
        devices improve, we are able to decrease costs for our aging devices. All refurbished or dated ALME devices are extremely well vetted and 
        scrutinized to ensure the devices are safe and working properly.
 
-# Board
+# Board Members
 * Jill Lin - Creative Director for Apple:
      * We believe Lin’s background as Creative Director at Apple will provide us with a good foundation for our own direction in product design. Apple is 
        well known for its beautiful and streamline-designed products and we are excited for that influence to improve our product design!
