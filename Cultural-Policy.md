@@ -2,7 +2,7 @@
 
 ## Core Values
 
-We do not want to be simply known as a company that manufactures devices that allows those with disabilities to live comfortably by themselves, we want to be known for our quality customer service. We want to receive feedback from our customers so that we may adapt to what our customers need or want. We don’t want our customers to have to worry about setting up or trouble shooting any of the devices that we provide, so we will take care of that hassle ourselves. We will set up any devices that we provide and provide routine software updates so that our customers don’t have to. 
+ALME is a company that does not want to be just known as a company that manufactures devices that allows those with disabilities to live comfortably by themselves, we want to be known for our quality customer service. We want to receive feedback from our customers so that we may adapt to what our customers need or want. We don’t want our customers to have to worry about setting up or trouble shooting any of the devices that we provide, so we will take care of that hassle ourselves. We will set up any devices that we provide and provide routine software updates so that our customers don’t have to. 
 
 ## Motivation
 
