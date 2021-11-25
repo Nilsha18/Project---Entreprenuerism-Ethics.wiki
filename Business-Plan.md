@@ -20,7 +20,9 @@ b. What devices are not in the market that can help people with disabilities?
 We have three primary external opportunities for our startup. The first is funding by the government. Because we will be making smart home devices for the elderly and physically disabled, we will be applying for grants from government agencies such as the CDC, Agency of Healthcare Research and Quality. Both organizations provide over $11 billion in grants for improving the accessibility and quality of health care. Our second opportunity is co-marketing with other smart product companies. We could pair our service with Google as they have a large selection of smart home products. Our last opportunity is public events such as hackathons. Hackathons will be our primary way of recruiting new employees and promoting our name within the tech industry. 
 
 https://www.ahrq.gov/funding/index.html
+
 https://www.cdc.gov/grants/index.html
+
 https://www.grantsformedical.com/federal-grants-for-medical-equipment.html
 
 ## Teams
